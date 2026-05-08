@@ -1,0 +1,24 @@
+{
+  "name": "tidal-registry",
+  "version": "1.0.0",
+  "description": "Temporal orchestrator for the Tidal ecosystem",
+  "main": "index.js",
+  "scripts": {
+    "test": "hardhat test",
+    "compile": "hardhat compile",
+    "deploy": "hardhat run scripts/deploy.js"
+  },
+  "keywords": [
+    "solidity",
+    "hardhat",
+    "ethereum",
+    "registry"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@openzeppelin/contracts": "^5.0.1",
+    "hardhat": "^2.19.4"
+  }
+}
